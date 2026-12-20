@@ -119,6 +119,19 @@ Line rules:
 - [ ] Caption ends with one honest question.
 - [ ] Written in the language of the video.
 
+### 9b. Long-form and series episodes (storytelling mode)
+
+Short-form rules make long videos sound choppy. For full episodes (for example a story series) and long-form videos, switch to storytelling mode:
+
+- Sentences may be longer and flow into each other. Vary length: a long descriptive sentence, then a short punch.
+- Every scene ends on a question, a risk or a sound that the next scene answers. Never close a scene completely.
+- Transitions carry tension: "But right at that moment ...", "What she didn't know yet ...", "Then she hears it.", "Three hours later ...". Never "Next" and never lists.
+- Open loops: plant a mystery early and pay it off late. A small twist every 60 to 90 seconds.
+- Stay close to the character: what they see, hear, smell and fear. Concrete details instead of summary.
+- Let quiet moments breathe briefly, then raise the pressure again. End every episode on a cliffhanger.
+- Measure every new episode against the episode that performed best, and rewrite the ones that fall short.
+- Checklist: no line reads like a fact list, every scene hands a question to the next, the episode ends unresolved.
+
 ### 10. Sources and safety
 
 - Rules come from the creator's own feedback on drafts, channel analytics and a study of viral videos.
