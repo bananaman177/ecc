@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 328,
-    "withTriggers": 43
+    "skills": 330,
+    "withTriggers": 44
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,7 +10,7 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "a15196cf7632c850aa9b58301c51a05f8cb86929efb60b900b15a9cb9fd73d7d",
+  "registryDigest": "47d979c2ab50f6dca11b4374510fbd028a50bec9223bf6590e9365f72c252f55",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -271,6 +271,18 @@
       "redis rate limiting",
       "cache invalidation"
     ],
+    "skill:reel-rewriter": [
+      "rewrite reel",
+      "rewrite short",
+      "video hook",
+      "reel script",
+      "shorts script",
+      "tiktok script",
+      "retention",
+      "hook rewrite",
+      "caption rewrite",
+      "episode cliffhanger"
+    ],
     "skill:regex-vs-llm-structured-text": [
       "parse invoice",
       "extract receipt data",
@@ -358,6 +370,16 @@
       "bounded concurrency mapper",
       "module boundary exports"
     ],
+    "skill:ui-canvas": [
+      "preview the component before committing",
+      "show me a mockup in the browser",
+      "ui canvas",
+      "let me resize and move elements myself",
+      "edit the mockup by hand then build it",
+      "check the design on mobile and desktop",
+      "approve the ui before you implement it",
+      "lovable style visual editing"
+    ],
     "skill:verification-loop": [
       "pre pr checks",
       "verification report",
@@ -376,17 +398,7 @@
       "yoruba bilingual ui",
       "test yoruba character preservation",
       "yoruba accents not rendering"
-    ],
-    "skill:ui-canvas": [
-      "preview the component before committing",
-      "show me a mockup in the browser",
-      "ui canvas",
-      "let me resize and move elements myself",
-      "edit the mockup by hand then build it",
-      "check the design on mobile and desktop",
-      "approve the ui before you implement it",
-      "lovable style visual editing"
     ]
   },
-  "triggersDigest": "b00be40af04a07aec545fb55cd23ca3fce77d0613ca392a3177bbc2f0238fc9c"
+  "triggersDigest": "55e4012fe53322db99861190963d62cd8b70e638bf9d579b7ec373f9ce454914"
 }
